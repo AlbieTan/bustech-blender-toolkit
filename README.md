@@ -2,6 +2,8 @@
 
 **NTU Team 1 · Singapore BusTech Grand Challenge 2026 · Second runner-up · Blender 5.2**
 
+**Status:** Competition project completed; this repository preserves the Blender assets and animation work.
+
 ## Project overview
 
 SightLine was our team's response to the Singapore BusTech Grand Challenge 2026: exploring how passengers who need assistance could board and alight from autonomous vehicles more confidently. Our prototype connected a smart bus stop, onboard sensing, a passenger app and a remote operator dashboard, combining assistance requests, computer vision, ramp deployment checks, and audio and visual guidance.
@@ -12,7 +14,7 @@ Our team achieved **second runner-up at the competition**. This repository conta
 
 **Watch the current sequence:** [Shots 1–2 · 1080p MP4](shots/renders/1-2.mp4) · [Open the editable 1–2 Blender timeline](shots/renders/1-2.blend) · [Browse all scene files](shots/)
 
-The 12-second sequence is **1920 × 1080, 24 fps, 288 frames**. It is a silent work-in-progress render; sound, captions and editorial overlays will be added in the film edit. The MP4 is a video export, while `1-2.blend` contains both original animated scenes on a single Blender timeline and needs no external movie file.
+The 12-second sequence is **1920 × 1080, 24 fps, 288 frames**. This is the latest available render from the completed competition project; it is silent and does not include sound, captions or editorial overlays. The MP4 is a video export, while `1-2.blend` contains both original animated scenes on a single Blender timeline and needs no external movie file.
 
 ## My contribution
 
