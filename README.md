@@ -18,6 +18,18 @@ The 12-second sequence is **1920 × 1080, 24 fps, 288 frames**. It is a silent w
 
 I contributed to the wider BusTech project and developed the Blender models, reusable scene assets and Python animation scripts for our competition video. These brought the bus, ramp, canopy, passenger scenes and bus stop environments together to communicate how the proposed boarding experience would work. I also organised the assets and documented the workflow so teammates could reuse them across scenes.
 
+## Product decisions and learnings
+
+**Providing more than one way to request help.** We combined computer vision with passenger-initiated assistance requests so passengers could communicate their needs without relying entirely on automated detection.
+
+**Separating assistance needs from deployment conditions.** Identifying someone who may need help and determining whether the ramp can deploy safely are separate problems. Our prototype therefore included checks of the vehicle-to-kerb gap and ramp area before deployment.
+
+**Keeping human support available.** We included a remote operator dashboard for situations that require clarification or assistance beyond the automated flow.
+
+**Communicating through different channels.** Audio and visual guidance provide passengers with more than one way to understand boarding status and what to do next.
+
+**What needs further validation.** Further testing would need to establish detection reliability, whether passengers understand the guidance, and when remote support should intervene.
+
 ## From assets to story
 
 | Stage | What is here now |
