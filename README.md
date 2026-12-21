@@ -1,14 +1,22 @@
 # SightLine — Autonomous Vehicle (Bus) Blender Kit
 
-**NTU Team 1 · Singapore BusTech Grand Challenge 2026 · Blender 5.2**
+**NTU Team 1 · Singapore BusTech Grand Challenge 2026 · Second runner-up · Blender 5.2**
 
-A reusable, stylized autonomous-bus concept and scene kit made for our team's three-minute accessibility story. This repository now follows the work from the **bus model**, through the **rider, before/after stops and Singapore-inspired street set**, to the first two animated shots.
+## Project overview
+
+SightLine was our team's response to the Singapore BusTech Grand Challenge 2026: exploring how passengers who need assistance could board and alight from autonomous vehicles more confidently. Our prototype connected a smart bus stop, onboard sensing, a passenger app and a remote operator dashboard, combining assistance requests, computer vision, ramp deployment checks, and audio and visual guidance.
+
+Our team achieved **second runner-up at the competition**. This repository contains the reusable Blender assets and Python animation scripts used to visualise the proposed passenger experience. It documents the visualisation component of the wider project; the working application and sensing systems are not included here.
 
 ![Full-resolution frame from Shot 1: bus arriving at the ordinary stop](shots/previews/s01_fullres_f121.png)
 
 **Watch the current sequence:** [Shots 1–2 · 1080p MP4](shots/renders/1-2.mp4) · [Open the editable 1–2 Blender timeline](shots/renders/1-2.blend) · [Browse all scene files](shots/)
 
 The 12-second sequence is **1920 × 1080, 24 fps, 288 frames**. It is a silent work-in-progress render; sound, captions and editorial overlays will be added in the film edit. The MP4 is a video export, while `1-2.blend` contains both original animated scenes on a single Blender timeline and needs no external movie file.
+
+## My contribution
+
+I contributed to the wider BusTech project and developed the Blender models, reusable scene assets and Python animation scripts for our competition video. These brought the bus, ramp, canopy, passenger scenes and bus stop environments together to communicate how the proposed boarding experience would work. I also organised the assets and documented the workflow so teammates could reuse them across scenes.
 
 ## From assets to story
 
