@@ -20,15 +20,13 @@ I contributed to the wider BusTech project and developed the Blender models, reu
 
 ## Product decisions and learnings
 
-**Providing more than one way to request help.** We combined computer vision with passenger-initiated assistance requests so passengers could communicate their needs without relying entirely on automated detection.
+**Working with the available autonomous bus.** Our team developed the assistance concept around the capabilities and constraints of the autonomous bus available for the challenge. This meant considering how the bus stop, onboard system, passenger app and remote support could work together throughout boarding and alighting.
 
-**Separating assistance needs from deployment conditions.** Identifying someone who may need help and determining whether the ramp can deploy safely are separate problems. Our prototype therefore included checks of the vehicle-to-kerb gap and ramp area before deployment.
+**Offering different ways to ask for help.** We combined computer vision with passenger-initiated requests, alongside audio and visual guidance. The intention was to give passengers different ways to communicate their needs and understand what to do next.
 
-**Keeping human support available.** We included a remote operator dashboard for situations that require clarification or assistance beyond the automated flow.
+**Separating detection from ramp deployment.** Identifying someone who may need assistance does not establish whether a ramp can deploy safely. We included checks of the vehicle-to-kerb gap and ramp area, with remote operator support for situations beyond the automated flow.
 
-**Communicating through different channels.** Audio and visual guidance provide passengers with more than one way to understand boarding status and what to do next.
-
-**What needs further validation.** Further testing would need to establish detection reliability, whether passengers understand the guidance, and when remote support should intervene.
+**What I took away.** The challenge helped me appreciate how an assistance experience depends on the vehicle's capabilities as well as the connections between its systems. These were prototype design choices; detection reliability, passenger understanding and the conditions for remote intervention still need further testing.
 
 ## From assets to story
 
