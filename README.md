@@ -1,4 +1,4 @@
-# SightLine — Autonomous Vehicle (Bus) Blender Kit
+# SightLine — BusTech Blender Toolkit
 
 **NTU Team 1 · Singapore BusTech Grand Challenge 2026 · Second runner-up · Blender 5.2**
 
