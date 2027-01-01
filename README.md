@@ -4,6 +4,8 @@
 
 **Status:** Competition project completed; this repository preserves the Blender assets and animation work.
 
+[My contribution](#my-contribution) · [Designing assistance around the available bus](#product-decisions-and-learnings)
+
 ## Project overview
 
 SightLine was our team's response to the Singapore BusTech Grand Challenge 2026: exploring how passengers who need assistance could board and alight from autonomous vehicles more confidently. Our prototype connected a smart bus stop, onboard sensing, a passenger app and a remote operator dashboard, combining assistance requests, computer vision, ramp deployment checks, and audio and visual guidance.
